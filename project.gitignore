@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results (keep CSV + plots if you want; see note below)
+# If you want to track results, COMMENT these two lines out
+results/results.csv
+results/plots/
+
+# Reports build artifacts
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+
+# Anything private
+*.env
